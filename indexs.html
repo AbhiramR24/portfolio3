@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhiram's Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">AR<span>.</span></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="nav-item active">Home</a>
+            <a href="#about" class="nav-item">About Me</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#skills" class="nav-item">Skills & Tools</a>
+            <a href="#education" class="nav-item">Training & Education</a>
+            <a href="#contact" class="nav-item">Contact Me</a>
+        </nav>
+    </header>
+
+    <main class="horizontal-container" id="scrollContainer">
+
+        <section id="home" class="panel">
+            <div class="container home-content">
+                <div class="home-text">
+                    <h1>Hi, I'm <span class="highlight">Abhiram Rajesh</span></h1>
+                    <p class="intro">I'm a Software Developer Intern at Konceptslab. I build web applications with HTML, CSS, and JavaScript and work on data analysis projects using Excel and Power BI. Skilled in data preprocessing and predictive modeling.</p>
+                    <div class="btn-group">
+                        <a href="assets\projects\Abhiram_s_resume.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download CV</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                    <div class="follow-me">
+                        <span>Follow Me —</span>
+                        <a href="https://github.com/AbhiramR24" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/abhiram-rajesh-363986221/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="home-img">
+                    <div class="img-frame">
+                        <img src="assets\abhiram-rajesh.jpg" alt="Profile Picture">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="panel">
+            <div class="container about-content">
+                <div class="about-left">
+                    <h2>About Me</h2>
+                    <p>I specialize in building sleek, interactive web applications using modern web technologies. With a eye for visual aesthetics and smooth interaction design, I bridge the gap between design and development.</p>
+                </div>
+                <div class="about-right">
+                    <div class="info-card">
+                        <i class="fa-solid fa-diagram-project"></i>
+                        <h3>Role</h3>
+                        <p>Software Developer Intern at Konceptslab</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Languages</h3>
+                        <p>JavaScript, HTML5, CSS3, Python</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        <h3>Education</h3>
+                        <p>B.Tech in Computer Science & Engineering</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="panel">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="card-img">
+                            <img src="assets\projects\ikea-dashboard-1.png" alt="Retail Customer Retention Analytics">
+                        </div>
+                        <h3>Retail Customer Retention Analytics</h3>
+                        <p>Implemented a Customer Retention Dashboard in Power BI, incorporating various datasets on demographics, transactions, and loyalty programs. Data modeling and transformations using Power Query, DAX measures and calculated columns for analysis of churn and customer behavior.</p>
+                        <div class="tag-group">
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Data Analytics</span>
+                            <span class="tag">DAX</span>
+                            <span class="tag">Power Query</span>
+                        </div>
+                        <a href="assets\projects\retail-customer-retention-ikea.docx" class="btn btn-card" download><i class="fa-solid fa-download"></i> Download Report</a>
+                        <a href="assets\projects\retail-customer-retention-ikea.pbix" class="btn btn-card" download><i class="fa-solid fa-download"></i> Download Power BI File</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="card-img">
+                            <img src="assets\projects\myntra-analytics-preview.svg" alt="Social Media Analytics for Strategic Branding">
+                        </div>
+                        <h3>Social Media Analytics for Strategic Branding</h3>
+                        <p>Designed and built a Social Media Intelligence Excel solution for efficient metric extraction, cleaning, and analysis.</p>
+                        <div class="tag-group">
+                            <span class="tag">Excel</span>
+                            <span class="tag">Data Analytics</span>
+                            <span class="tag">Data Cleaning</span>
+                            <span class="tag">Data Visualization</span>
+                        </div>
+                        <a href="assets\projects\myntra-social-media-analytics.xlsx" class="btn btn-card" download><i class="fa-solid fa-download"></i> Download Excel File</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="card-img">
+                            <img src="assets\projects\Study2Easy.png" alt="Project 3">
+                        </div>
+                        <h3>Study-2-Easy</h3>
+                        <p>
+                            It is an application that helps the students to access notes.pdf.
+                        </p>
+                            
+                        <div class="tag-group">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="panel">
+            <div class="container">
+                <h2 class="section-title">Skills & Tools</h2>
+                <div class="skills-wrapper">
+                    <div class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</div>
+                    <div class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                    <div class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</div>
+                    <div class="skill-tag"><i class="fa-solid fa-robot"></i> ChatGPT</div>
+                    <div class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</div>
+                    <div class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</div>
+                    <div class="skill-tag"><i class="devicon-jupyter-plain colored"></i> Jupyter Notebook</div>
+                    <div class="skill-tag"><i class="fa-brands fa-python"></i> Python</div>
+                    <div class="skill-tag"><i class="devicon-googlecolab-plain colored"></i> Google Colab</div>
+                    <div class="skill-tag"><i class="fa-solid fa-file-excel"></i> MS Excel</div>
+                    <div class="skill-tag"><i class="fa-brands fa-microsoft"></i> MS Office</div>
+                    <div class="skill-tag"><i class="fa-solid fa-building"></i> MIS</div>
+                    <div class="skill-tag"><i class="fa-solid fa-chart-pie"></i> Power BI</div>
+                    <div class="skill-tag"><i class="devicon-mysql-plain colored"></i> MySQL</div>
+                    <div class="skill-tag"><i class="fa-solid fa-chart-line"></i> Data Analytics & Interpretation</div>
+                    <div class="skill-tag"><i class="fa-solid fa-magnifying-glass"></i> Research and Analytics</div>
+                    <div class="skill-tag"><i class="fa-solid fa-robot"></i> Generative AI Tools</div>
+                    <div class="skill-tag"><i class="devicon-vscode-plain colored"></i> VS Code</div>
+                    <div class="skill-tag"><i class="fa-solid fa-language"></i> English Proficiency (Spoken & Written)</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="panel">
+            <div class="container edu-training-content">
+                <div class="col-half">
+                    <h2>Training & Certifications</h2>
+                    <div class="timeline-item">
+                        <h4>Data Science</h4>
+                        <span class="date">Nov 2025 - Apr 2026</span>
+                        <p>Internshala, Virtual</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Data Analyst In Python, Tableau, SQL & ChatGPT</h4>
+                        <span class="date">Jul 2025</span>
+                        <p>Udemy, Virtual</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>The Complete Python Developer</h4>
+                        <span class="date">May 2023 - Jun 2023</span>
+                        <p>Udemy, Virtual</p>
+                    </div>
+                </div>
+                <div class="col-half">
+                    <h2>Education</h2>
+                    <div class="timeline-item">
+                        <h4>B.Tech, Computer Science & Engineering</h4>
+                        <span class="date">2021 - 2025</span>
+                        <p>K.R. Mangalam University</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Senior Secondary (XII), CBSE</h4>
+                        <span class="date">2019 - 2021</span>
+                        <p>Sherwood Convent School, Gurgaon</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Secondary (X), CBSE</h4>
+                        <span class="date">2018 - 2019</span>
+                        <p>Mother Teresa Public School, Jalahalli, Bangalore<p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="panel">
+            <div class="container contact-content">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>abvalath@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Gurgoan, Haryana, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
