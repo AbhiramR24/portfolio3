@@ -1,5 +1,22 @@
 
 document.addEventListener('DOMContentLoaded', () => {
+    const preloader = document.getElementById('preloader');
+    const preloaderNumber = document.getElementById('preloaderNumber');
+    let currentPercentage = 0;
+
+    const loadingInterval = setInterval(() => {
+        currentPercentage += Math.floor(Math.random() * 8) + 3;
+        if (currentPercentage >= 100) {
+            currentPercentage = 100;
+            clearInterval(loadingInterval);
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+            }, 300);
+        }
+        preloaderNumber.textContent = currentPercentage < 10 ? `0${currentPercentage}` : currentPercentage;
+    }, 40);
+
+
     const scrollContainer = document.getElementById('scrollContainer');
     const sections = document.querySelectorAll('.panel');
     const navItems = document.querySelectorAll('.nav-item');

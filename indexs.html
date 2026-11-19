@@ -10,6 +10,13 @@
 </head>
 <body>
 
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <span class="preloader-number" id="preloaderNumber">00</span>
+            <span class="preloader-label">Abhiram's Portfolio</span>
+        </div>
+    </div>
+
     <header class="navbar">
         <div class="logo">AR<span>.</span></div>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
@@ -29,24 +36,52 @@
 
     <main class="horizontal-container" id="scrollContainer">
 
-        <section id="home" class="panel">
+        <section id="home" class="panel home-panel">
             <div class="container home-content">
-                <div class="home-text">
-                    <h1>Hi, I'm <span class="highlight">Abhiram Rajesh</span></h1>
-                    <p class="intro">I'm a Software Developer Intern at Konceptslab. I build web applications with HTML, CSS, and JavaScript and work on data analysis projects using Excel and Power BI. Skilled in data preprocessing and predictive modeling.</p>
-                    <div class="btn-group">
-                        <a href="assets\projects\Abhiram_s_resume.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download CV</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                <div class="home-top-meta">
+                    <span class="status-badge"><span class="pulse-dot"></span> Available for Development </span>
+                    <span class="location-tag"> Gurgaon, Haryana</span>
+                </div>
+                <div class="home-main-grid">
+                    <div class="home-headline-wrapper">
+                        <h1 class="home-title">
+                            <span class="reveal-line">Hi, I'm</span>
+                            <span class="reveal-line highlight-outline">Abhiram Rajesh</span>
+                        </h1>
+                        <p class="home-bio">
+                            Software Developer Intern at Konceptslab. I build interactive web applications and execute data analysis using modern tech stacks.
+                        </p>
+                        <div class="btn-group">
+                            <a href="assets/projects/Abhiram_s_resume.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download CV</a>
+                            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        </div>
+                        <div class="follow-me">
+                            <span>Follow Me —</span>
+                            <a href="https://github.com/AbhiramR24" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/abhiram-rajesh-363986221/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
                     </div>
-                    <div class="follow-me">
-                        <span>Follow Me —</span>
-                        <a href="https://github.com/AbhiramR24" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/abhiram-rajesh-363986221/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                    <div class="home-side-content">
+                        <div class="home-img-frame">
+                            <img src="assets/abhiram-rajesh.jpg" alt="Abhiram Rajesh Profile Picture">
+                        </div>
                     </div>
                 </div>
-                <div class="home-img">
-                    <div class="img-frame">
-                        <img src="assets\abhiram-rajesh.jpg" alt="Profile Picture">
+                <div class="home-ticker">
+                    <div class="ticker-track">
+                        <span>// SOFTWARE DEVELOPER INTERN</span>
+                        <span>•</span>
+                        <span>DATA ANALYTICS & VISUALIZATION</span>
+                        <span>•</span>
+                        <span>HTML/CSS & JAVASCRIPT </span>
+                        <span>•</span>
+                        <span>SOFTWARE DEVELOPER INTERN</span>
+                        <span>•</span>
+                        <span>DATA ANALYTICS & VISUALIZATION</span>
+                        <span>•</span>
+                        <span>HTML/CSS & JAVASCRIPT </span>
+                        <span>•</span>
                     </div>
                 </div>
             </div>
