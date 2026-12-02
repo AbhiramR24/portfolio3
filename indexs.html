@@ -114,83 +114,86 @@
         </section>
 
         <section id="projects" class="panel">
-            <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="card-img">
-                            <img src="assets\projects\ikea-dashboard-1.png" alt="Retail Customer Retention Analytics">
+            <div class="container projects-container">
+                <div class="projects-heading">
+                    <span class="section-kicker">Selected work / 2023—2025</span>
+                    <h2 class="section-title">Projects <span>in practice.</span></h2>
+                </div>
+                <div class="projects-carousel" aria-label="Project showcase">
+                    <button class="project-arrow" id="previousProject" type="button" aria-label="Previous project">
+                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                    </button>
+                    <div class="projects-list" id="projectsList" aria-live="polite">
+                    <article class="project-story is-active">
+                        <div class="project-visual">
+                            <span class="project-number">01</span>
+                            <img src="assets/projects/ikea-dashboard-1.png" alt="Retail Customer Retention Analytics dashboard">
                         </div>
-                        <h3>Retail Customer Retention Analytics</h3>
-                        <p>Implemented a Customer Retention Dashboard in Power BI, incorporating various datasets on demographics, transactions, and loyalty programs. Data modeling and transformations using Power Query, DAX measures and calculated columns for analysis of churn and customer behavior.</p>
-                        <div class="tag-group">
-                            <span class="tag">Power BI</span>
-                            <span class="tag">Data Analytics</span>
-                            <span class="tag">DAX</span>
-                            <span class="tag">Power Query</span>
+                        <div class="project-copy">
+                            <p class="project-type">Business intelligence · Customer insights</p>
+                            <h3>Retail Customer Retention Analytics</h3>
+                            <p class="project-description">A Power BI dashboard bringing together demographic, transaction, and loyalty data to make churn patterns and customer behavior easier to explore. Built with Power Query transformations, data modeling, and custom DAX measures.</p>
+                            <div class="tag-group">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">DAX</span>
+                                <span class="tag">Power Query</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="assets/projects/retail-customer-retention-ikea.docx" class="project-link" download><i class="fa-solid fa-download"></i> Report</a>
+                                <a href="assets/projects/retail-customer-retention-ikea.pbix" class="project-link" download><i class="fa-solid fa-download"></i> Power BI file</a>
+                            </div>
                         </div>
-                        <a href="assets\projects\retail-customer-retention-ikea.docx" class="btn btn-card" download><i class="fa-solid fa-download"></i> Download Report</a>
-                        <a href="assets\projects\retail-customer-retention-ikea.pbix" class="btn btn-card" download><i class="fa-solid fa-download"></i> Download Power BI File</a>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="card-img">
-                            <img src="assets\projects\myntra-analytics-preview.svg" alt="Social Media Analytics for Strategic Branding">
+                    <article class="project-story" hidden>
+                        <div class="project-visual">
+                            <span class="project-number">02</span>
+                            <img src="assets/projects/myntra-analytics-preview.svg" alt="Social Media Analytics for Strategic Branding preview">
                         </div>
-                        <h3>Social Media Analytics for Strategic Branding</h3>
-                        <p>Designed and built a Social Media Intelligence Excel solution for efficient metric extraction, cleaning, and analysis.</p>
-                        <div class="tag-group">
-                            <span class="tag">Excel</span>
-                            <span class="tag">Data Analytics</span>
-                            <span class="tag">Data Cleaning</span>
-                            <span class="tag">Data Visualization</span>
+                        <div class="project-copy">
+                            <p class="project-type">Social media · Brand strategy</p>
+                            <h3>Social Media Analytics for Strategic Branding</h3>
+                            <p class="project-description">An Excel-based social media intelligence solution designed to extract, clean, and analyze performance metrics for clearer brand decisions.</p>
+                            <div class="tag-group">
+                                <span class="tag">Excel</span>
+                                <span class="tag">Data cleaning</span>
+                                <span class="tag">Visualization</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="assets/projects/myntra-social-media-analytics.xlsx" class="project-link" download><i class="fa-solid fa-download"></i> Excel file</a>
+                            </div>
                         </div>
-                        <a href="assets\projects\myntra-social-media-analytics.xlsx" class="btn btn-card" download><i class="fa-solid fa-download"></i> Download Excel File</a>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="card-img">
-                            <img src="assets\projects\Study2Easy.png" alt="Project 3">
+                    <article class="project-story" hidden>
+                        <div class="project-visual">
+                            <span class="project-number">03</span>
+                            <img src="assets/projects/Study2Easy.png" alt="Study-2-Easy application preview">
                         </div>
-                        <h3>Study-2-Easy</h3>
-                        <p>
-                            It is an application that helps the students to access notes.pdf.
-                        </p>
-                            
-                        <div class="tag-group">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
+                        <div class="project-copy">
+                            <p class="project-type">Web application · Student resources</p>
+                            <h3>Study-2-Easy</h3>
+                            <p class="project-description">A straightforward student resource application that helps learners find and access study notes in PDF format.</p>
+                            <div class="tag-group">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
                         </div>
+                    </article>
                     </div>
+                    <button class="project-arrow" id="nextProject" type="button" aria-label="Next project">
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <p class="project-counter" id="projectCounter" aria-live="polite">01 / 03</p>
                 </div>
             </div>
         </section>
 
         <section id="skills" class="panel">
-            <div class="container">
+            <div class="container skills-container">
                 <h2 class="section-title">Skills & Tools</h2>
-                <div class="skills-wrapper">
-                    <div class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</div>
-                    <div class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
-                    <div class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</div>
-                    <div class="skill-tag"><i class="fa-solid fa-robot"></i> ChatGPT</div>
-                    <div class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</div>
-                    <div class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</div>
-                    <div class="skill-tag"><i class="devicon-jupyter-plain colored"></i> Jupyter Notebook</div>
-                    <div class="skill-tag"><i class="fa-brands fa-python"></i> Python</div>
-                    <div class="skill-tag"><i class="devicon-googlecolab-plain colored"></i> Google Colab</div>
-                    <div class="skill-tag"><i class="fa-solid fa-file-excel"></i> MS Excel</div>
-                    <div class="skill-tag"><i class="fa-brands fa-microsoft"></i> MS Office</div>
-                    <div class="skill-tag"><i class="fa-solid fa-building"></i> MIS</div>
-                    <div class="skill-tag"><i class="fa-solid fa-chart-pie"></i> Power BI</div>
-                    <div class="skill-tag"><i class="devicon-mysql-plain colored"></i> MySQL</div>
-                    <div class="skill-tag"><i class="fa-solid fa-chart-line"></i> Data Analytics & Interpretation</div>
-                    <div class="skill-tag"><i class="fa-solid fa-magnifying-glass"></i> Research and Analytics</div>
-                    <div class="skill-tag"><i class="fa-solid fa-robot"></i> Generative AI Tools</div>
-                    <div class="skill-tag"><i class="devicon-vscode-plain colored"></i> VS Code</div>
-                    <div class="skill-tag"><i class="fa-solid fa-language"></i> English Proficiency (Spoken & Written)</div>
-                </div>
+                <div class="bubble-field" id="bubbleField" role="list" aria-label="Animated technical skills and tools"></div>
             </div>
         </section>
 
